@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DreamDestiny - Immersive Virtual Travel</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <!-- Google Fonts: Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top bg-white shadow-sm" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-primary" href="#home">DreamDestiny</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#destinations">Destinations</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero d-flex align-items-center justify-content-center text-center" role="banner" aria-label="Hero section">
+    <div class="hero-overlay p-4 rounded-3">
+      <h1 class="typewriter display-4 fw-bold text-white" id="hero-title" aria-live="polite"></h1>
+      <p class="lead text-white mt-3">Embark on immersive virtual journeys to explore breathtaking landscapes and vibrant destinations.</p>
+      <a href="#destinations" class="btn btn-primary btn-lg mt-4">Start Your Adventure</a>
+    </div>
+  </section>
+
+  <!-- Destinations Section -->
+  <section id="destinations" class="destinations-section py-5">
+    <div class="container">
+      <div class="section-header">
+        <div class="row text-center">
+          <div class="col-lg-8 mx-auto">
+            <h2 class="section-heading animate-on-scroll">Popular Destinations</h2>
+            <div class="underline mx-auto mb-4"></div>
+            <p class="section-subheading animate-on-scroll">Discover the world's most breathtaking destinations through our immersive virtual experiences.</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Featured Destination -->
+      <div class="featured-destination mb-5 animate-on-scroll">
+        <div class="featured-card">
+          <div class="featured-image">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Swiss Alps" class="img-fluid">
+            <div class="featured-overlay">
+              <div class="featured-content">
+                <span class="featured-badge">Featured Destination</span>
+                <h3 class="featured-title">Swiss Alps Adventure</h3>
+                <p class="featured-description">Experience the majestic beauty of snow-capped peaks, pristine alpine landscapes, and charming mountain villages in this immersive virtual journey through the heart of the Swiss Alps.</p>
+                <div class="featured-stats">
+                  <div class="stat-item">
+                    <i class="fas fa-star text-warning"></i>
+                    <span>4.9/5</span>
+                  </div>
+                  <div class="stat-item">
+                    <i class="fas fa-users text-primary"></i>
+                    <span>2.3k+ Visitors</span>
+                  </div>
+                  <div class="stat-item">
+                    <i class="fas fa-clock text-info"></i>
+                    <span>45 min Experience</span>
+                  </div>
+                </div>
+                <button class="btn btn-primary btn-lg mt-3">Start Virtual Tour</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Destination Categories -->
+      <div class="destination-categories mb-5">
+        <div class="row">
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="category-card animate-on-scroll">
+              <div class="category-icon">
+                <i class="fas fa-mountain"></i>
+              </div>
+              <h4>Mountain Escapes</h4>
+              <p>Alpine adventures and peak experiences</p>
+              <span class="category-count">12 Destinations</span>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="category-card animate-on-scroll">
+              <div class="category-icon">
+                <i class="fas fa-umbrella-beach"></i>
+              </div>
+              <h4>Beach Paradises</h4>
+              <p>Crystal clear waters and golden sands</p>
+              <span class="category-count">18 Destinations</span>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="category-card animate-on-scroll">
+              <div class="category-icon">
+                <i class="fas fa-city"></i>
+              </div>
+              <h4>Urban Adventures</h4>
+              <p>Modern cities and cultural hubs</p>
+              <span class="category-count">15 Destinations</span>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="category-card animate-on-scroll">
+              <div class="category-icon">
+                <i class="fas fa-tree"></i>
+              </div>
+              <h4>Nature Retreats</h4>
+              <p>Serene forests and wildlife sanctuaries</p>
+              <span class="category-count">20 Destinations</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Destination Cards Grid -->
+      <div class="destinations-grid-wrapper">
+        <div class="section-header mb-5">
+          <div class="row text-center">
+            <div class="col-lg-8 mx-auto">
+              <h3 class="section-heading">Explore More Destinations</h3>
+              <div class="underline mx-auto mb-4"></div>
+              <p class="section-subheading">Discover our curated collection of world-class virtual experiences</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="destinations-grid">
+          <div class="destination-card animate-on-scroll">
+            <div class="card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Santorini" class="card-img-top">
+              <div class="card-overlay">
+                <div class="overlay-content">
+                  <h5 class="card-title">Santorini, Greece</h5>
+                  <p class="overlay-description">White-washed buildings and stunning Mediterranean sunsets</p>
+                  <div class="overlay-stats">
+                    <span><i class="fas fa-star text-warning"></i> 4.8</span>
+                    <span><i class="fas fa-users text-primary"></i> 3.1k</span>
+                  </div>
+                </div>
+              </div>
+              <div class="card-badge">Popular</div>
+            </div>
+            <div class="card-body">
+              <div class="card-header">
+                <h5 class="card-title">Santorini, Greece</h5>
+                <div class="card-rating">
+                  <i class="fas fa-star text-warning"></i>
+                  <span>4.8</span>
+                </div>
+              </div>
+              <p class="card-text">Wander through the iconic white-washed buildings and experience breathtaking Mediterranean sunsets from the caldera edge.</p>
+              <div class="destination-features">
+                <span class="feature-tag"><i class="fas fa-sun"></i> Sunset Views</span>
+                <span class="feature-tag"><i class="fas fa-archway"></i> Architecture</span>
+                <span class="feature-tag"><i class="fas fa-water"></i> Sea Views</span>
+              </div>
+              <div class="destination-stats">
+                <span><i class="fas fa-users text-primary"></i> 3.1k Visitors</span>
+                <span><i class="fas fa-clock text-info"></i> 30 min</span>
+              </div>
+              <button class="btn btn-outline-primary btn-sm w-100 mt-3">Explore Now</button>
+            </div>
+          </div>
+          
+          <div class="destination-card center-card animate-on-scroll">
+            <div class="card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="California Coast" class="card-img-top">
+              <div class="card-overlay">
+                <div class="overlay-content">
+                  <h5 class="card-title">California Coast</h5>
+                  <p class="overlay-description">Dramatic Pacific coastline with rugged cliffs</p>
+                  <div class="overlay-stats">
+                    <span><i class="fas fa-star text-warning"></i> 4.7</span>
+                    <span><i class="fas fa-users text-primary"></i> 1.8k</span>
+                  </div>
+                </div>
+              </div>
+              <div class="card-badge">New</div>
+            </div>
+            <div class="card-body">
+              <div class="card-header">
+                <h5 class="card-title">California Coast</h5>
+                <div class="card-rating">
+                  <i class="fas fa-star text-warning"></i>
+                  <span>4.7</span>
+                </div>
+              </div>
+              <p class="card-text">Explore the dramatic Pacific coastline with its rugged cliffs, golden beaches, and iconic Big Sur landscapes.</p>
+              <div class="destination-features">
+                <span class="feature-tag"><i class="fas fa-mountain"></i> Coastal Cliffs</span>
+                <span class="feature-tag"><i class="fas fa-umbrella-beach"></i> Beaches</span>
+                <span class="feature-tag"><i class="fas fa-tree"></i> Redwoods</span>
+              </div>
+              <div class="destination-stats">
+                <span><i class="fas fa-users text-primary"></i> 1.8k Visitors</span>
+                <span><i class="fas fa-clock text-info"></i> 40 min</span>
+              </div>
+              <button class="btn btn-outline-primary btn-sm w-100 mt-3">Explore Now</button>
+            </div>
+          </div>
+          
+          <div class="destination-card animate-on-scroll">
+            <div class="card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Japanese Gardens" class="card-img-top">
+              <div class="card-overlay">
+                <div class="overlay-content">
+                  <h5 class="card-title">Japanese Gardens</h5>
+                  <p class="overlay-description">Tranquil gardens and traditional architecture</p>
+                  <div class="overlay-stats">
+                    <span><i class="fas fa-star text-warning"></i> 4.9</span>
+                    <span><i class="fas fa-users text-primary"></i> 2.7k</span>
+                  </div>
+                </div>
+              </div>
+              <div class="card-badge">Premium</div>
+            </div>
+            <div class="card-body">
+              <div class="card-header">
+                <h5 class="card-title">Japanese Gardens</h5>
+                <div class="card-rating">
+                  <i class="fas fa-star text-warning"></i>
+                  <span>4.9</span>
+                </div>
+              </div>
+              <p class="card-text">Find tranquility in meticulously crafted gardens featuring traditional architecture, serene ponds, and seasonal beauty.</p>
+              <div class="destination-features">
+                <span class="feature-tag"><i class="fas fa-leaf"></i> Zen Gardens</span>
+                <span class="feature-tag"><i class="fas fa-torii-gate"></i> Temples</span>
+                <span class="feature-tag"><i class="fas fa-water"></i> Ponds</span>
+              </div>
+              <div class="destination-stats">
+                <span><i class="fas fa-users text-primary"></i> 2.7k Visitors</span>
+                <span><i class="fas fa-clock text-info"></i> 35 min</span>
+              </div>
+              <button class="btn btn-outline-primary btn-sm w-100 mt-3">Explore Now</button>
+            </div>
+          </div>
+          
+          <div class="destination-card animate-on-scroll">
+            <div class="card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Northern Lights" class="card-img-top">
+              <div class="card-overlay">
+                <div class="overlay-content">
+                  <h5 class="card-title">Northern Lights</h5>
+                  <p class="overlay-description">Magical aurora borealis in Arctic skies</p>
+                  <div class="overlay-stats">
+                    <span><i class="fas fa-star text-warning"></i> 4.8</span>
+                    <span><i class="fas fa-users text-primary"></i> 1.5k</span>
+                  </div>
+                </div>
+              </div>
+              <div class="card-badge">Exclusive</div>
+            </div>
+            <div class="card-body">
+              <div class="card-header">
+                <h5 class="card-title">Northern Lights</h5>
+                <div class="card-rating">
+                  <i class="fas fa-star text-warning"></i>
+                  <span>4.8</span>
+                </div>
+              </div>
+              <p class="card-text">Witness the magical aurora borealis dancing across the Arctic sky in this exclusive virtual experience.</p>
+              <div class="destination-features">
+                <span class="feature-tag"><i class="fas fa-star"></i> Aurora</span>
+                <span class="feature-tag"><i class="fas fa-snowflake"></i> Arctic</span>
+                <span class="feature-tag"><i class="fas fa-moon"></i> Night Sky</span>
+              </div>
+              <div class="destination-stats">
+                <span><i class="fas fa-users text-primary"></i> 1.5k Visitors</span>
+                <span><i class="fas fa-clock text-info"></i> 50 min</span>
+              </div>
+              <button class="btn btn-outline-primary btn-sm w-100 mt-3">Explore Now</button>
+            </div>
+          </div>
+          
+          <div class="destination-card animate-on-scroll">
+            <div class="card-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Swiss Alps" class="card-img-top">
+              <div class="card-overlay">
+                <div class="overlay-content">
+                  <h5 class="card-title">Swiss Alps</h5>
+                  <p class="overlay-description">Majestic peaks and alpine landscapes</p>
+                  <div class="overlay-stats">
+                    <span><i class="fas fa-star text-warning"></i> 4.9</span>
+                    <span><i class="fas fa-users text-primary"></i> 2.3k</span>
+                  </div>
+                </div>
+              </div>
+              <div class="card-badge">Featured</div>
+            </div>
+            <div class="card-body">
+              <div class="card-header">
+                <h5 class="card-title">Swiss Alps</h5>
+                <div class="card-rating">
+                  <i class="fas fa-star text-warning"></i>
+                  <span>4.9</span>
+                </div>
+              </div>
+              <p class="card-text">Experience the majestic beauty of snow-capped peaks and pristine alpine landscapes in the heart of Switzerland.</p>
+              <div class="destination-features">
+                <span class="feature-tag"><i class="fas fa-mountain"></i> Peaks</span>
+                <span class="feature-tag"><i class="fas fa-snowflake"></i> Snow</span>
+                <span class="feature-tag"><i class="fas fa-home"></i> Villages</span>
+              </div>
+              <div class="destination-stats">
+                <span><i class="fas fa-users text-primary"></i> 2.3k Visitors</span>
+                <span><i class="fas fa-clock text-info"></i> 45 min</span>
+              </div>
+              <button class="btn btn-outline-primary btn-sm w-100 mt-3">Explore Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Call to Action -->
+      
+    </div>
+  </section>
+
+  <!-- Virtual Travel Experience Section -->
+  <section class="virtual-experience-section py-5">
+    <div class="container">
+      <div class="section-header">
+        <div class="row text-center">
+          <div class="col-lg-8 mx-auto">
+            <h2 class="section-heading animate-on-scroll">Immersive Virtual Travel Experience</h2>
+            <div class="underline mx-auto mb-4"></div>
+            <p class="section-subheading animate-on-scroll">Experience the world's most breathtaking destinations through cutting-edge virtual reality technology.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- VR Features Grid -->
+      <div class="vr-features-grid mb-5">
+        <div class="row">
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="vr-feature-card animate-on-scroll">
+              <div class="vr-feature-icon">
+                <i class="fas fa-vr-cardboard"></i>
+              </div>
+              <h4>360° Immersive Views</h4>
+              <p>Experience destinations in stunning 360-degree panoramic views with realistic depth and perspective.</p>
+              <div class="vr-feature-stats">
+                <span><i class="fas fa-eye"></i> 8K Resolution</span>
+                <span><i class="fas fa-compress-arrows-alt"></i> 360° Coverage</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="vr-feature-card animate-on-scroll">
+              <div class="vr-feature-icon">
+                <i class="fas fa-headphones"></i>
+              </div>
+              <h4>Spatial Audio</h4>
+              <p>Immerse yourself in authentic ambient sounds and local audio experiences from each destination.</p>
+              <div class="vr-feature-stats">
+                <span><i class="fas fa-volume-up"></i> 3D Audio</span>
+                <span><i class="fas fa-microphone"></i> Local Sounds</span>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="vr-feature-card animate-on-scroll">
+              <div class="vr-feature-icon">
+                <i class="fas fa-mobile-alt"></i>
+              </div>
+              <h4>Multi-Platform Access</h4>
+              <p>Enjoy virtual travel experiences on VR headsets, smartphones, tablets, and desktop computers.</p>
+              <div class="vr-feature-stats">
+                <span><i class="fas fa-vr-cardboard"></i> VR Ready</span>
+                <span><i class="fas fa-mobile"></i> Mobile Optimized</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Virtual Travel Demo -->
+      <div class="virtual-demo-section mb-5">
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-4 mb-lg-0">
+            <div class="virtual-demo-content animate-on-scroll">
+              <h3>Experience Virtual Reality Travel</h3>
+              <p class="lead mb-4">Step into a new world with our cutting-edge VR technology that transports you to the most beautiful destinations on Earth.</p>
+              
+              <div class="vr-benefits">
+                <div class="vr-benefit-item">
+                  <i class="fas fa-check-circle text-success"></i>
+                  <span>No travel restrictions or visa requirements</span>
+                </div>
+                <div class="vr-benefit-item">
+                  <i class="fas fa-check-circle text-success"></i>
+                  <span>Instant access to any destination worldwide</span>
+                </div>
+                <div class="vr-benefit-item">
+                  <i class="fas fa-check-circle text-success"></i>
+                  <span>Experience destinations in different seasons</span>
+                </div>
+                <div class="vr-benefit-item">
+                  <i class="fas fa-check-circle text-success"></i>
+                  <span>Accessible for people with mobility challenges</span>
+                </div>
+              </div>
+              
+              <div class="virtual-demo-buttons mt-4">
+                <button class="btn btn-primary btn-lg me-3">
+                  <i class="fas fa-play me-2"></i>
+                  Try VR Demo
+                </button>
+                <button class="btn btn-outline-primary btn-lg">
+                  <i class="fas fa-download me-2"></i>
+                  Download VR App
+                </button>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-lg-6">
+            <div class="virtual-demo-visual animate-on-scroll">
+              <div class="vr-headset-showcase">
+                <div class="vr-headset">
+                  <i class="fas fa-vr-cardboard"></i>
+                </div>
+                <div class="vr-scene-preview">
+                  <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="VR Scene" class="img-fluid rounded">
+                  <div class="vr-overlay">
+                    <i class="fas fa-play-circle"></i>
+                    <span>Experience in VR</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Virtual Travel Stats -->
+      <div class="virtual-stats-section">
+        <div class="row text-center">
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="virtual-stat-card animate-on-scroll">
+              <div class="stat-number">50+</div>
+              <div class="stat-label">Virtual Destinations</div>
+              <div class="stat-description">Explore the world's most beautiful places</div>
+            </div>
+          </div>
+          
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="virtual-stat-card animate-on-scroll">
+              <div class="stat-number">10k+</div>
+              <div class="stat-label">Happy Travelers</div>
+              <div class="stat-description">Users who've experienced virtual travel</div>
+            </div>
+          </div>
+          
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="virtual-stat-card animate-on-scroll">
+              <div class="stat-number">4.9★</div>
+              <div class="stat-label">User Rating</div>
+              <div class="stat-description">Average satisfaction score</div>
+            </div>
+          </div>
+          
+          <div class="col-lg-3 col-md-6 mb-4">
+            <div class="virtual-stat-card animate-on-scroll">
+              <div class="stat-number">24/7</div>
+              <div class="stat-label">Available</div>
+              <div class="stat-description">Travel anytime, anywhere</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about-section py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-5 mb-lg-0">
+                  <div class="about-content animate-on-scroll">
+          <div class="section-header text-start">
+            <h2 class="section-heading">About DreamDestiny</h2>
+            <div class="underline mb-4"></div>
+          </div>
+            <p class="lead mb-4">We believe everyone deserves to experience the world's most beautiful destinations, regardless of physical limitations or travel constraints.</p>
+            <p class="mb-4">Our cutting-edge virtual reality technology transports you to breathtaking locations around the globe, offering immersive experiences that feel incredibly real.</p>
+            
+            <div class="features-grid">
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-vr-cardboard"></i>
+                </div>
+                <div class="feature-content">
+                  <h5>Immersive VR</h5>
+                  <p>360° panoramic views with realistic soundscapes</p>
+                </div>
+              </div>
+              
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-globe"></i>
+                </div>
+                <div class="feature-content">
+                  <h5>Global Access</h5>
+                  <p>Explore destinations from anywhere in the world</p>
+                </div>
+              </div>
+              
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <div class="feature-content">
+                  <h5>24/7 Availability</h5>
+                  <p>Experience destinations at any time, day or night</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-6">
+          <div class="about-image animate-on-scroll">
+            <div class="image-stack">
+              <div class="image-item">
+                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="VR Experience" class="img-fluid rounded">
+              </div>
+              <div class="image-item">
+                <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Virtual Travel" class="img-fluid rounded">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section py-5">
+    <div class="container">
+      <div class="section-header">
+        <div class="row text-center">
+          <div class="col-lg-8 mx-auto">
+            <h2 class="section-heading animate-on-scroll">Get In Touch</h2>
+            <div class="underline mx-auto mb-4"></div>
+            <p class="section-subheading animate-on-scroll">Ready to start your virtual adventure? Contact us to learn more about our immersive experiences.</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="row">
+        <div class="col-lg-8 mx-auto">
+          <div class="contact-form-wrapper animate-on-scroll">
+            <form class="contact-form">
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <div class="form-floating">
+                    <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+                    <label for="name">Your Name</label>
+                  </div>
+                </div>
+                <div class="col-md-6 mb-3">
+                  <div class="form-floating">
+                    <input type="email" class="form-control" id="email" placeholder="Your Email" required>
+                    <label for="email">Your Email</label>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="mb-3">
+                <div class="form-floating">
+                  <input type="text" class="form-control" id="subject" placeholder="Subject" required>
+                  <label for="subject">Subject</label>
+                </div>
+              </div>
+              
+              <div class="mb-4">
+                <div class="form-floating">
+                  <textarea class="form-control" id="message" placeholder="Your Message" style="height: 120px" required></textarea>
+                  <label for="message">Your Message</label>
+                </div>
+              </div>
+              
+              <div class="text-center">
+                <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 mb-4 mb-lg-0">
+          <h5 class="text-white mb-3">DreamDestiny</h5>
+          <p class="text-muted">Embark on immersive virtual journeys to explore breathtaking landscapes and vibrant destinations around the world.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        
+        <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+          <h6 class="text-white mb-3">Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+          <h6 class="text-white mb-3">Destinations</h6>
+          <ul class="list-unstyled">
+            <li><a href="#">Europe</a></li>
+            <li><a href="#">Asia</a></li>
+            <li><a href="#">Americas</a></li>
+            <li><a href="#">Africa</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-4">
+          <h6 class="text-white mb-3">Newsletter</h6>
+          <p class="text-muted mb-3">Subscribe to get updates on new destinations and experiences.</p>
+          <div class="newsletter-form">
+            <div class="input-group">
+              <input type="email" class="form-control" placeholder="Your email address" aria-label="Email for newsletter">
+              <button class="btn btn-primary" type="button">Subscribe</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <hr class="my-4 border-secondary">
+      
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <p class="text-muted mb-0">&copy; 2024 DreamDestiny. All rights reserved.</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <a href="#" class="text-muted me-3">Privacy Policy</a>
+          <a href="#" class="text-muted">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- jQuery -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <!-- Custom JS -->
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
